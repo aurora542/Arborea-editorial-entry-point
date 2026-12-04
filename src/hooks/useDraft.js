@@ -87,6 +87,10 @@ export function useSeedDraftFromCart({ hydrated, lines, service, skuToId, setIte
         date: line.date ?? "",
         unitPrice: line.unitPrice,
         ...(line.options?.duration ? { duration: line.options.duration } : {}),
+        /* Canonical id, not the localised label in `options` — restoring the
+         * label would put "Morning" into a field the page compares against
+         * "morning", and the chip would come back unselected. */
+        ...(line.data?.timeOfDay ? { timeOfDay: line.data.timeOfDay } : {}),
       };
     }
 

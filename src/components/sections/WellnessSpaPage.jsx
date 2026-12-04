@@ -11,6 +11,7 @@ import { skuOf, titleOf, enString, lineIdOf } from "@/lib/sku";
 import { money } from "@/lib/format";
 import QtyStepper from "@/components/ui/QtyStepper";
 import DateField from "@/components/ui/DateField";
+import Chip from "@/components/ui/Chip";
 import {
   TbArrowLeft, TbCircleCheck, TbBrandWhatsapp, TbPhoto,
   TbSparkles, TbDroplet, TbFlame, TbLeaf, TbWind, TbSun,
@@ -22,6 +23,45 @@ const WHATSAPP = "50685011042";
 const SPA_COLOR = "#8B5A3C";
 
 /* ── sub-components ───────────────────────────────────────── */
+
+/*
+ * Preferred time of day, asked alongside the date on every bookable treatment.
+ *
+ * `morning`/`afternoon` are the canonical ids that reach the order record; the
+ * labels are localised. Built on the shared `Chip` rather than a hand-rolled
+ * pair of buttons (CLAUDE.md: don't re-introduce one-off controls), and
+ * page-local because the spa is the only service that books a time window —
+ * promote it to `ui/` the day a second one does.
+ *
+ * Deliberately NOT on the enhancement add-ons: those attach to a treatment that
+ * already carries a time, and asking twice would invite contradictory answers.
+ */
+const TIME_SLOTS = ["morning", "afternoon"];
+
+function TimeOfDayField({ value, onChange, tone = "dark" }) {
+  const { t } = useI18n();
+  return (
+    <div className="flex flex-col gap-2">
+      <span className={`font-sans text-xs ${tone === "dark" ? "text-[#EDE5D8]/55" : "text-[#222E2C]/55"}`}>
+        {t("wellnessSpa.ui.preferredTime")}
+      </span>
+      <div className="flex gap-2" role="radiogroup" aria-label={t("wellnessSpa.ui.preferredTime")}>
+        {TIME_SLOTS.map((slot) => (
+          <Chip
+            key={slot}
+            type="radio"
+            tone={tone}
+            label={t(`wellnessSpa.ui.${slot}`)}
+            selected={value === slot}
+            /* Picking the active one clears it — the field is optional, and
+               without this there is no way back to "no preference". */
+            onClick={() => onChange(value === slot ? "" : slot)}
+          />
+        ))}
+      </div>
+    </div>
+  );
+}
 
 function MassageCard({ name, description, image, groupId, durations, draft }) {
   const { t } = useI18n();
@@ -46,6 +86,11 @@ function MassageCard({ name, description, image, groupId, durations, draft }) {
   const changeDate = (newDate) => {
     if (!selected) return;
     draft.set(groupId, { date: newDate });
+  };
+
+  const changeTime = (slot) => {
+    if (!selected) return;
+    draft.set(groupId, { timeOfDay: slot });
   };
 
   return (
@@ -88,6 +133,7 @@ function MassageCard({ name, description, image, groupId, durations, draft }) {
               <QtyStepper value={qty} onChange={changeQty} min={1} size="sm" tone="dark" label={t("wellnessSpa.ui.quantity")} />
             </div>
             <DateField value={date} onChange={changeDate} optional tone="dark" />
+            <TimeOfDayField value={selected?.timeOfDay ?? ""} onChange={changeTime} />
           </div>
         )}
       </div>
@@ -151,6 +197,11 @@ function FacialItemCard({ item, id, draft }) {
     draft.set(id, { date: newDate });
   };
 
+  const changeTime = (slot) => {
+    if (!entry) return;
+    draft.set(id, { timeOfDay: slot });
+  };
+
   return (
     <div
       style={selected ? { backgroundColor: SPA_COLOR } : undefined}
@@ -182,14 +233,19 @@ function FacialItemCard({ item, id, draft }) {
             </div>
             <QtyStepper value={qty} onChange={changeQty} min={0} size="sm" tone={selected ? "dark" : "light"} label={t("wellnessSpa.ui.quantity")} />
           </div>
-          {selected && <DateField value={date} onChange={changeDate} optional tone="dark" />}
+          {selected && (
+            <>
+              <DateField value={date} onChange={changeDate} optional tone="dark" />
+              <TimeOfDayField value={entry?.timeOfDay ?? ""} onChange={changeTime} />
+            </>
+          )}
         </div>
       </div>
     </div>
   );
 }
 
-function PackageCard({ pkg, qty, onQtyChange, entry, onDateChange }) {
+function PackageCard({ pkg, qty, onQtyChange, entry, onDateChange, onTimeChange }) {
   const { t } = useI18n();
   const selected = qty > 0;
   const date = entry?.date ?? "";
@@ -227,8 +283,9 @@ function PackageCard({ pkg, qty, onQtyChange, entry, onDateChange }) {
       </div>
 
       {selected && (
-        <div className="pt-4 border-t border-white/10">
+        <div className="pt-4 border-t border-white/10 flex flex-col gap-3">
           <DateField value={date} onChange={onDateChange} optional tone="dark" />
+          <TimeOfDayField value={entry?.timeOfDay ?? ""} onChange={onTimeChange} />
         </div>
       )}
     </div>
@@ -405,6 +462,13 @@ export default function WellnessSpaPage() {
       /* "90 min" is the same string in both locales, so a number can be read off
        * it safely — but the sheet gets the number, not the label. */
       const durationMin = parseInt(duration, 10);
+      /* Two representations on purpose (CLAUDE.md): `options` carries the label
+       * the guest saw, in their language, because describeLine() joins option
+       * VALUES with the keys hidden — so it has to read on its own. `data`
+       * carries the canonical id, which is what the concierge sheet and any
+       * future scheduling logic should key off. */
+      const timeOfDay = entry.timeOfDay || "";
+      const timeLabel = timeOfDay ? t(`wellnessSpa.ui.${timeOfDay}`) : "";
       out.push({
         lineId: lineIdOf(SERVICE, sku, entry.duration),
         service: SERVICE,
@@ -416,8 +480,15 @@ export default function WellnessSpaPage() {
         unitPrice: entry.unitPrice ?? 0,
         byQuote: false,
         date: entry.date ?? "",
-        options: { ...options, ...(entry.duration ? { duration: entry.duration } : {}) },
-        data: Number.isFinite(durationMin) ? { durationMin } : {},
+        options: {
+          ...options,
+          ...(entry.duration ? { duration: entry.duration } : {}),
+          ...(timeLabel ? { timeOfDay: timeLabel } : {}),
+        },
+        data: {
+          ...(Number.isFinite(durationMin) ? { durationMin } : {}),
+          ...(timeOfDay ? { timeOfDay } : {}),
+        },
       });
     };
 
@@ -659,9 +730,14 @@ export default function WellnessSpaPage() {
                   draft.set(pkgId, { date: newDate });
                 };
 
+                const handleTimeChange = (slot) => {
+                  if (!pkgItem) return;
+                  draft.set(pkgId, { timeOfDay: slot });
+                };
+
                 return (
                   <PackageCard key={i} pkg={pkg} qty={pkgQty} onQtyChange={handleQtyChange}
-                    entry={pkgItem} onDateChange={handleDateChange} />
+                    entry={pkgItem} onDateChange={handleDateChange} onTimeChange={handleTimeChange} />
                 );
               })}
             </div>

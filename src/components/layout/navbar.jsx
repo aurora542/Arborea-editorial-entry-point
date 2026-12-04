@@ -12,7 +12,10 @@ import { TbChevronDown, TbChevronRight, TbShoppingBag } from "react-icons/tb";
 const NAV_LINKS = [
   { key: "houses",      href: "/#casas" },
   { key: "tours",       href: "/#tours" },
-  { key: "goodToKnow",  href: "/#bueno-saber" },
+  /* The guest guide is a standalone route, not a home-page anchor. Its label is
+   * deliberately the shortest in the list ("Guide" / "Guía") — the xl row is
+   * already close to its width budget and a longer one pushes the cart pill. */
+  { key: "guide",       href: "/guide/" },
   { key: "emergencias", href: "/#emergencias" },
 ];
 

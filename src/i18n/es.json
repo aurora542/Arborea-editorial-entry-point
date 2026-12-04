@@ -1905,8 +1905,8 @@
     "links": {
       "houses": "Casas",
       "tours": "Tours y Actividades",
-      "goodToKnow": "Bueno Saber",
-      "emergencias": "Contactos de Emergencia"
+      "emergencias": "Contactos de Emergencia",
+      "guide": "Guía"
     }
   },
   "properties": {
@@ -1945,8 +1945,8 @@
           "href": "/#tours"
         },
         {
-          "label": "Bueno Saber",
-          "href": "/#bueno-saber"
+          "label": "Guía del huésped",
+          "href": "/guide/"
         },
         {
           "label": "Contactos de Emergencia",
@@ -2268,7 +2268,10 @@
       "step4": "Revisa y envía",
       "step4Body": "Baja al resumen del pedido, agrega alergias o notas, y envía — confirmamos antes de tu estadía.",
       "enhancements": "Complementos",
-      "enhancementsLocked": "Selecciona un masaje, facial o paquete arriba para desbloquear los complementos."
+      "enhancementsLocked": "Selecciona un masaje, facial o paquete arriba para desbloquear los complementos.",
+      "preferredTime": "Horario preferido",
+      "morning": "Mañana",
+      "afternoon": "Tarde"
     }
   },
   "fishingTours": {
@@ -2752,5 +2755,887 @@
     "name": "Nombre",
     "whatsappOptional": "WhatsApp (opcional)",
     "required": "Obligatorio"
+  },
+  "guide": {
+    "pill": "Antes y durante su estadía",
+    "title": "Guía del huésped",
+    "subtitle": "Dos cosas que vale la pena leer: qué traer y a dónde ir una vez que llegue. Todo lo que sigue está escrito por quienes viven en esta costa.",
+    "backToTop": "Volver arriba",
+    "jumpTo": "Ir a",
+    "topics": {
+      "checklist": {
+        "label": "Antes de viajar",
+        "short": "Equipaje",
+        "kicker": "Tema 01",
+        "title": "Equipaje y preparación",
+        "description": "Una lista probada para una aventura en Costa Rica — qué empacar, qué dejar en casa y las pocas cosas que los huéspedes siempre desearían haber traído."
+      },
+      "explore": {
+        "label": "Explorar la zona",
+        "short": "Explorar",
+        "kicker": "Tema 02",
+        "title": "Playas, naturaleza y favoritos locales",
+        "description": "Playas, cataratas, parques nacionales y los restaurantes, cafés y lugares del día a día que realmente usamos — con la ruta a un toque."
+      }
+    },
+    "checklist": {
+      "kicker": "Tema 01 — Antes de viajar",
+      "heading": "Equipaje para su viaje",
+      "description": "La ropa adecuada hace una diferencia real aquí. El clima de Costa Rica cambia según la región y la altura, así que las capas y las telas de secado rápido siempre ganan al volumen.",
+      "nav": {
+        "weather": "Clima y temporadas",
+        "tips": "Sí y no",
+        "lists": "Qué empacar",
+        "family": "Con niños",
+        "rain": "Empacar para la lluvia"
+      },
+      "weather": {
+        "kicker": "Empiece aquí",
+        "heading": "Clima y temporadas",
+        "description": "Lo que empaque depende mucho más de cuándo viene que de a dónde va. Costa Rica no tiene realmente cuatro estaciones — tiene una mitad seca y una mitad verde, y la temperatura casi no cambia entre ellas.",
+        "seasonsLabel": "Las dos mitades del año",
+        "seasons": {
+          "dry": {
+            "label": "Temporada seca",
+            "range": "Mediados de diciembre – abril",
+            "body": "Cielos azules, muy poca lluvia y la luz más brillante del año. También es la más calurosa y la más concurrida, con polvo en los caminos de lastre y el bosque en su punto más seco."
+          },
+          "transition": {
+            "label": "De transición",
+            "range": "Abril y noviembre",
+            "body": "Los meses bisagra y, sin mucho ruido, dos de los mejores para venir. Días mayormente secos con algún aguacero por la tarde, y el paisaje verde sin la multitud."
+          },
+          "green": {
+            "label": "Temporada verde",
+            "range": "Mayo – mediados de noviembre",
+            "body": "Lluvia casi todos los días, pero casi nunca todo el día. Todo está exuberante, los ríos y las cataratas van llenos, las playas están tranquilas y los precios son más amables."
+          }
+        },
+        "rhythm": {
+          "heading": "Cómo transcurre un día de verdad",
+          "body": "En esta costa puede esperar entre 24 y 32 °C durante todo el año, en cualquiera de las dos temporadas. Lo que cambia es el cielo, y cambia con un horario bastante predecible.",
+          "points": [
+            "Las mañanas son la parte confiable del día, en casi todos los meses. El cielo suele estar más despejado entre el amanecer y el mediodía — por eso recomendamos planear playas, paseos en bote y trayectos largos antes del almuerzo.",
+            "Las nubes se forman hacia el mediodía y la lluvia, cuando llega, suele aparecer por la tarde o al inicio de la noche.",
+            "La lluvia aquí es fuerte y corta, no suave e interminable. Una o dos horas, y luego despeja.",
+            "La altura lo cambia todo. Veinte minutos tierra adentro y cuesta arriba pueden ser bastante más frescos y mucho más lluviosos que la playa de la que acaba de salir.",
+            "La humedad es alta todo el año. Las telas de secado rápido le sirven más que llevar más ropa."
+          ]
+        },
+        "selector": {
+          "label": "¿Viaja en un mes específico?",
+          "hint": "Elija su mes para ver con más detalle qué esperar.",
+          "rainLabel": "Lluvia típica",
+          "packLabel": "Lleve además",
+          "highlightLabel": "También sucede",
+          "scale": [
+            "Muy baja",
+            "Baja",
+            "Moderada",
+            "Alta",
+            "Muy alta"
+          ]
+        },
+        "months": {
+          "jan": {
+            "label": "Enero",
+            "short": "Ene",
+            "headline": "Plena temporada seca",
+            "body": "Uno de los meses más secos y soleados del año, con una brisa constante del Pacífico. Mañanas despejadas, tardes despejadas y la mejor visibilidad del año para paseos en bote y snorkel.",
+            "pack": "Buena protección solar, un sombrero y más agua de la que cree que necesita.",
+            "highlight": "Las ballenas jorobadas del hemisferio norte están en Marino Ballena."
+          },
+          "feb": {
+            "label": "Febrero",
+            "short": "Feb",
+            "headline": "El mes más seco",
+            "body": "El bosque está seco, los caminos de lastre polvorientos y el cielo se mantiene abierto casi todos los días. Caluroso al mediodía, muy agradable por las noches.",
+            "pack": "Lentes de sol y una bufanda liviana o buff para los caminos polvorientos.",
+            "highlight": "Continúa la temporada de ballenas jorobadas."
+          },
+          "mar": {
+            "label": "Marzo",
+            "short": "Mar",
+            "headline": "Seco y caliente",
+            "body": "El tramo más caliente del año, con sol fuerte desde media mañana. Las playas se disfrutan mejor temprano o al final del día.",
+            "pack": "Electrolitos, sombrero y una camisa UV de manga larga.",
+            "highlight": "Las últimas semanas de la temporada de ballenas del norte."
+          },
+          "apr": {
+            "label": "Abril",
+            "short": "Abr",
+            "headline": "El cambio de temporada",
+            "body": "Mayormente seco, con los primeros aguaceros cortos de la tarde hacia el final del mes. El bosque empieza a reverdecer y el calor cede un poco.",
+            "pack": "Una chaqueta impermeable plegable, por si acaso.",
+            "highlight": ""
+          },
+          "may": {
+            "label": "Mayo",
+            "short": "May",
+            "headline": "Empieza la temporada verde",
+            "body": "Vuelven las lluvias, normalmente como un aguacero fuerte por la tarde después de una mañana despejada. Todo se pone verde en un par de semanas y las primeras cataratas reviven.",
+            "pack": "Chaqueta impermeable, una bolsa seca y ropa de secado rápido.",
+            "highlight": ""
+          },
+          "jun": {
+            "label": "Junio",
+            "short": "Jun",
+            "headline": "Verde y estable",
+            "body": "Se asienta un ritmo confiable: mañanas soleadas, lluvia por la tarde. Las cataratas van fuertes, el bosque suena lleno de vida y las playas están tranquilas.",
+            "pack": "Zapatos para agua, para ríos y cataratas.",
+            "highlight": ""
+          },
+          "jul": {
+            "label": "Julio",
+            "short": "Jul",
+            "headline": "El veranillo",
+            "body": "Julio suele traer un periodo más seco en medio de la temporada verde — aquí se le llama el veranillo. Espere más sol del que sugiere el calendario, con lluvia todavía probable al final del día.",
+            "pack": "Protección solar y chaqueta impermeable — va a usar las dos.",
+            "highlight": "Llegan las ballenas jorobadas del hemisferio sur."
+          },
+          "aug": {
+            "label": "Agosto",
+            "short": "Ago",
+            "headline": "Verde, cálido y tranquilo",
+            "body": "La lluvia vuelve a aumentar durante el mes, todavía sobre todo por la tarde y la noche. Uno de los mejores meses del año para ver fauna.",
+            "pack": "Repelente de insectos y un segundo par de zapatos.",
+            "highlight": "Temporada de avistamiento de ballenas."
+          },
+          "sep": {
+            "label": "Septiembre",
+            "short": "Set",
+            "headline": "El mes más lluvioso",
+            "body": "El mes más lluvioso de esta costa, y el más dramático. Las mañanas suelen seguir despejadas; las tardes van en serio. Los ríos y las cataratas están en su punto más lleno y la costa está casi vacía.",
+            "pack": "Una buena chaqueta impermeable, bolsas secas para electrónicos y una bolsa para ropa mojada.",
+            "highlight": "Pico de avistamiento de ballenas."
+          },
+          "oct": {
+            "label": "Octubre",
+            "short": "Oct",
+            "headline": "Lluvioso, exuberante y vacío",
+            "body": "El otro mes muy lluvioso, y el más tranquilo del año. Si la lluvia no le molesta, la costa es prácticamente suya.",
+            "pack": "Todo lo impermeable, más una capa abrigada para las noches frescas.",
+            "highlight": "Lo último de la temporada de ballenas del sur."
+          },
+          "nov": {
+            "label": "Noviembre",
+            "short": "Nov",
+            "headline": "Secándose",
+            "body": "La lluvia va cediendo a lo largo del mes, y la segunda mitad suele sentirse como una temporada seca adelantada — con el paisaje todavía completamente verde de los meses anteriores.",
+            "pack": "Una chaqueta impermeable liviana para la primera mitad del mes.",
+            "highlight": ""
+          },
+          "dec": {
+            "label": "Diciembre",
+            "short": "Dic",
+            "headline": "Vuelve la temporada seca",
+            "body": "Para la lluvia, se abren los cielos y el verde de los meses húmedos sigue por todas partes. El mes favorito de mucha gente en esta costa.",
+            "pack": "Protección solar y una capa abrigada para las noches ventosas.",
+            "highlight": "Empiezan a llegar las ballenas jorobadas del norte."
+          }
+        }
+      },
+      "tips": {
+        "kicker": "Cinco reglas",
+        "heading": "Qué sí y qué no empacar",
+        "doLabel": "Sí",
+        "dontLabel": "No",
+        "items": [
+          {
+            "tone": "do",
+            "title": "Empaque según el clima y su itinerario",
+            "points": [
+              "Tome en cuenta cada actividad programada al empacar — la ropa adecuada hace una gran diferencia.",
+              "Las capas son clave. El clima varía según la región y la elevación.",
+              "Elija ropa liviana y de secado rápido siempre que pueda.",
+              "Traiga zapatos cómodos para caminar y explorar.",
+              "Lleve un atuendo más arreglado para una cena especial o una salida de noche."
+            ]
+          },
+          {
+            "tone": "dont",
+            "title": "No empaque todo en la maleta",
+            "points": [
+              "Si su equipaje se retrasa o se pierde, un bolso de mano con medicamentos, documentos importantes, objetos de valor y una muda de ropa puede salvarle el viaje."
+            ]
+          },
+          {
+            "tone": "do",
+            "title": "Empaque liviano",
+            "points": [
+              "Se permite una maleta mediana y un equipaje de mano como una mochila, bolso o duffel pequeño.",
+              "Traiga solo lo que realmente necesite — usted cargará su propio equipaje.",
+              "Y no olvide dejar espacio para los recuerdos."
+            ]
+          },
+          {
+            "tone": "dont",
+            "title": "No traiga artículos de aseo de tamaño completo",
+            "points": [
+              "Ni siquiera necesita traer lo básico: toda estadía en Arbórea incluye shampoo, acondicionador, jabón corporal y crema corporal de una marca local orgánica.",
+              "Para lo demás, elija envases de viaje para ahorrar espacio y reducir peso.",
+              "Puede reabastecerse durante el viaje si lo necesita."
+            ]
+          },
+          {
+            "tone": "do",
+            "title": "Haga su maleta fácil de identificar",
+            "points": [
+              "Amarre una cinta de color llamativo o una etiqueta al asa para reconocerla rápido en la faja de equipaje."
+            ]
+          }
+        ]
+      },
+      "greenSeason": {
+        "kicker": "¿Viaja en temporada verde?",
+        "heading": "Empacar para la lluvia",
+        "lead": "La lluvia es parte de la aventura aquí, y rara vez le cuesta un día completo. Lo que sí le cuesta es ropa seca — así que todo el truco está en llevar cosas que se recuperen rápido y mantener bien selladas las pocas que deben quedarse secas.",
+        "blocks": [
+          {
+            "label": "Cómo son los días en realidad",
+            "points": [
+              "Las mañanas despejadas son la norma, incluso en setiembre. Haga lo importante antes del almuerzo.",
+              "Los aguaceros suelen llegar a media tarde y duran de una a tres horas; luego despeja.",
+              "El paisaje está en su mejor momento: ríos llenos, cataratas a toda potencia, todo verde.",
+              "Mucha menos gente en las playas y en los parques."
+            ]
+          },
+          {
+            "label": "Qué traer",
+            "points": [
+              "Una chaqueta impermeable liviana o un poncho. Una sombrilla rara vez sobrevive al viento de aquí.",
+              "Dos pares de zapatos, para que uno se seque mientras usa el otro.",
+              "Telas de secado rápido en vez de algodón — el algodón se queda húmedo todo el día con esta humedad.",
+              "Una bolsa seca o estuche impermeable para el celular, los documentos y la cámara.",
+              "Bolsas con cierre o una bolsa impermeable para la ropa mojada de regreso.",
+              "Una toalla pequeña de microfibra que viva en la mochila del día."
+            ]
+          },
+          {
+            "label": "En la carretera",
+            "points": [
+              "Los aguaceros de la tarde reducen mucho la visibilidad. Salga más temprano, no más tarde.",
+              "Los caminos de lastre y los pasos de río cambian rápido después de una lluvia fuerte. Nunca cruce agua en movimiento si no puede ver el fondo.",
+              "Consúltenos las condiciones antes de un trayecto largo — las revisamos a diario."
+            ]
+          }
+        ],
+        "footerLabel": "Nuestro mejor consejo",
+        "footer": "Empaque liviano, sea flexible y disfrute la lluvia."
+      },
+      "proTip": {
+        "badge": "Consejo",
+        "title": "No empaque demasiados zapatos",
+        "body": "Un zapato cómodo de diario, calzado adecuado para senderismo y un par de sandalias aptas para el agua cubren casi todas las aventuras."
+      },
+      "lists": {
+        "kicker": "Marque lo suyo",
+        "heading": "Qué empacar",
+        "description": "Toque un ítem para marcarlo. Su progreso se mantiene en este dispositivo durante la sesión.",
+        "progressLabel": "listo",
+        "ofLabel": "de",
+        "reset": "Limpiar todo",
+        "allDone": "Todo listo. Que tenga un viaje maravilloso."
+      },
+      "groups": {
+        "adventure": {
+          "title": "Para la aventura",
+          "subtitle": "Salidas, senderos, agua y sol",
+          "items": [
+            "Mochila pequeña de día",
+            "Botella reutilizable de agua",
+            "Linterna frontal o linterna pequeña",
+            "Binoculares (si tiene)",
+            "Chaqueta impermeable liviana",
+            "Tenis cómodos",
+            "Zapatos de senderismo",
+            "Sandalias cerradas o zapatos para agua",
+            "Medias",
+            "Ropa transpirable de secado rápido",
+            "Camisa UV manga larga / licra",
+            "Sombrero de pesca o gorra",
+            "Repelente de insectos",
+            "Bloqueador amigable con el océano",
+            "Lentes de sol",
+            "Bolsa seca / estuche impermeable para el celular",
+            "Traje de baño",
+            "Toalla de secado rápido"
+          ]
+        },
+        "electronics": {
+          "title": "Electrónicos",
+          "subtitle": "Carga, fotos y respaldos",
+          "items": [
+            "Celular + cargador",
+            "Batería portátil",
+            "Estuche impermeable para el celular",
+            "Cámara / GoPro (opcional)",
+            "Tarjeta de memoria extra (si la necesita)"
+          ]
+        },
+        "personal": {
+          "title": "Artículos personales",
+          "subtitle": "Documentos, medicamentos y comodidad diaria",
+          "items": [
+            "Pasaporte + respaldo digital",
+            "Copia del pasaporte",
+            "Copia de la información del seguro de viaje",
+            "Productos de higiene personal",
+            "Medicamentos recetados",
+            "Ropa casual y liviana",
+            "Pijamas",
+            "Ropa interior",
+            "Tapones para los oídos",
+            "Suéter liviano o fleece",
+            "Chanclas",
+            "Bálsamo labial",
+            "Libreta (opcional)"
+          ]
+        },
+        "kids": {
+          "title": "Pequeños aventureros",
+          "subtitle": "Bebés y niños pequeños",
+          "items": [
+            "Silla o asiento elevador para el carro",
+            "Portabebés o mochila de senderismo",
+            "Zapatos cerrados para agua",
+            "Camisa UV / licra",
+            "Sombrero para el sol",
+            "Trajes de baño extra",
+            "Mudas de ropa extra",
+            "Chaqueta impermeable liviana o poncho",
+            "Medias extra",
+            "Bolsa para ropa mojada",
+            "Botella de agua para niños",
+            "Sus snacks favoritos",
+            "Objeto de apego o juguete favorito",
+            "Toallitas húmedas y pañuelos",
+            "Bloqueador apto para niños",
+            "Repelente de insectos",
+            "Medicamentos",
+            "Artículos personales esenciales"
+          ]
+        }
+      },
+      "waterShoes": {
+        "badge": "Opcional, muy recomendado",
+        "title": "Sandalias cerradas o zapatos para agua",
+        "body": "Valen el espacio para cataratas, playas, ríos, kayak y cualquier actividad en el agua. Busque calzado cómodo, de secado rápido y con buen agarre."
+      },
+      "daypack": {
+        "badge": "Consejo para el día",
+        "title": "Qué llevar al salir",
+        "body": "Lleve consigo la chaqueta impermeable, el bloqueador, el repelente, la botella de agua, el celular, sus medicamentos personales y algunos esenciales cuando salga a pasar el día."
+      },
+      "family": {
+        "kicker": "¿Viaja con pequeños aventureros?",
+        "heading": "Qué hace que los días en familia funcionen",
+        "lead": "Costa Rica es maravillosa con niños — agua tibia, fauna lo bastante cerca para señalarla y lugares muy distintos a poca distancia entre sí. Unas pocas decisiones pequeñas son lo que separa un día largo de un día precioso.",
+        "blocks": [
+          {
+            "label": "Para moverse",
+            "points": [
+              "En Costa Rica la ley exige sistema de retención infantil para niños hasta los 12 años o de menos de 1.45 m. Traiga su propia silla si puede — no siempre hay disponible del tamaño correcto.",
+              "Los caminos aquí son sinuosos. Tenga agua, snacks, toallitas y una muda de ropa al alcance de la mano, no en la cajuela.",
+              "Las distancias se ven cortas en el mapa y toman más tiempo en la práctica. Planee una cosa principal por día y deje que el resto surja.",
+              "Un portabebés gana a la carriola casi en todas partes aquí — los senderos, la arena y las aceras de los pueblos no son terreno de carriola."
+            ]
+          },
+          {
+            "label": "Sol, agua e insectos",
+            "points": [
+              "El sol es fuerte incluso con nubes. Una licra de manga larga protege mejor que cualquier rutina de reaplicación.",
+              "Zapatos cerrados para agua, siempre: piedras y conchas en las playas, roca resbalosa en los ríos y arena caliente al mediodía.",
+              "Las corrientes de resaca son reales en esta costa. Mantenga a los niños al alcance de la mano y, donde haya salvavidas, pregúnteles dónde es seguro antes de entrar.",
+              "Un repelente apto para niños, aplicado antes del atardecer — es cuando llegan los zancudos.",
+              "No les dé comida a los monos, por más que se acerquen, y mantenga la comida sellada en la terraza."
+            ]
+          },
+          {
+            "label": "Lluvia, ropa mojada y descanso",
+            "points": [
+              "Un poco de lluvia no tiene por qué detener la diversión — pero duplique lo que normalmente llevaría de medias, trajes de baño y ropa. Aquí todo se seca despacio.",
+              "Una bolsa impermeable mantiene la ropa mojada lejos de todo lo demás en la mochila.",
+              "Mantenga siempre una muda completa en el carro. Se va a usar.",
+              "Deje una hora tranquila en la tarde. El calor cansa a los niños mucho más rápido que la caminata."
+            ]
+          },
+          {
+            "label": "Comodidad",
+            "points": [
+              "Un juguete o una cobija favorita hacen mucho trabajo silencioso en una casa desconocida.",
+              "Snacks conocidos para el primer día o dos, mientras todos se ajustan al calor y los horarios.",
+              "Tapones para quienes tienen el sueño ligero — la selva es hermosa y no es silenciosa a las 5 a. m."
+            ]
+          }
+        ],
+        "footerLabel": "Cuéntenos antes de llegar",
+        "footer": "Envíenos las edades de sus niños y tendremos la casa lista — cuna, silla de comer, seguridad en la piscina y lo que necesite."
+      }
+    },
+    "explore": {
+      "kicker": "Tema 02 — Explorar la zona",
+      "heading": "Hecho por locales",
+      "description": "Hay muchísimas playas hermosas por explorar en la costa del Pacífico Sur — desde arena remota y tranquila hasta pueblos de surf y formaciones rocosas extraordinarias. Aquí es a donde mandamos a nuestros propios amigos.",
+      "mapCta": "Abrir en Google Maps",
+      "mapCtaShort": "Cómo llegar",
+      "callCta": "Llamar",
+      "whatsappCta": "WhatsApp",
+      "websiteCta": "Sitio web",
+      "localPick": "Favorito local",
+      "driveLabel": "desde la casa",
+      "driveShort": "min",
+      "driveAria": "Tiempo en carro desde la casa",
+      "tideCta": "Mareas",
+      "approxNote": "Los tiempos son estimados en carro desde la casa, redondeados a cinco minutos. Calcule más con lluvia fuerte por la tarde.",
+      "goodToKnow": "Bueno saber",
+      "placeCount": "lugares",
+      "tides": {
+        "navLabel": "Mareas",
+        "badge": "Lea esto primero",
+        "heading": "Siempre revise la marea",
+        "intro": "Lo más importante al visitar las playas del Pacífico de Costa Rica es revisar la tabla de mareas antes de salir.",
+        "cycle": "Normalmente hay dos mareas altas y dos bajas en 24 horas: unas 6 horas con 12 minutos entre una alta y una baja, y cerca de 12 horas con 25 minutos entre dos mareas altas consecutivas.",
+        "statesLabel": "Las cuatro etapas",
+        "states": [
+          {
+            "label": "Marea baja",
+            "body": "El mar se retira y deja más playa expuesta — se camina mejor, aparecen pozas y es el mejor momento para ciertas playas."
+          },
+          {
+            "label": "Marea subiendo",
+            "body": "El agua va regresando y la playa se reduce considerablemente."
+          },
+          {
+            "label": "Marea alta",
+            "body": "El mar llega a su punto más alto y a veces cubre casi toda la playa."
+          },
+          {
+            "label": "Marea bajando",
+            "body": "El agua se retira de nuevo poco a poco."
+          }
+        ],
+        "recommendationLabel": "Nuestra recomendación",
+        "recommendation": "Planifique sus visitas a la playa alrededor de la marea baja siempre que pueda. Llegar un par de horas antes del punto más bajo es ideal — el agua ya se está retirando y suele haber más playa para disfrutar.",
+        "warning": "Cuando la marea cambia, el agua puede subir sorprendentemente rápido y reducir la playa. Esté pendiente de la hora y evite zonas donde el agua pueda bloquearle el regreso.",
+        "cta": "Ver la tabla de mareas de Bahía Uvita"
+      },
+      "categories": {
+        "beaches": {
+          "label": "Playas",
+          "heading": "Playas para explorar",
+          "description": "Cada una ofrece algo distinto. Revise la marea antes de elegir."
+        },
+        "waterfalls": {
+          "label": "Cataratas",
+          "heading": "Cataratas",
+          "description": "Pozas en la selva, toboganes naturales de roca y unas horas lejos del calor."
+        },
+        "parks": {
+          "label": "Parques nacionales",
+          "heading": "Parques nacionales",
+          "description": "Costa y bosque protegidos a poca distancia de la casa."
+        },
+        "food": {
+          "label": "Comida",
+          "heading": "Dónde comer",
+          "description": "El pueblo de Ojochal está a cinco minutos de la casa y tiene una escena gastronómica desproporcionada para su tamaño; Uvita queda a media hora al norte y tiene el resto. Todo está agrupado por zona, con lo más cercano primero.",
+          "subs": {
+            "ojochal": {
+              "label": "Pueblo de Ojochal",
+              "description": "Sorprendentemente bueno para un pueblo tan pequeño — francés, asiático, costarricense y todo lo demás, a pocos minutos entre sí y de usted."
+            },
+            "restaurants": {
+              "label": "Uvita y alrededores",
+              "description": "Vale el viaje al norte, y es fácil combinarlo con un día de playa o con las compras."
+            },
+            "breakfast": {
+              "label": "Desayunos y café",
+              "description": "Dónde empezar el día antes de salir a la playa."
+            }
+          }
+        },
+        "essentials": {
+          "label": "Esenciales",
+          "heading": "Esenciales del día a día",
+          "description": "Supermercado, farmacia, banco, gasolina, reparaciones y una pescadería — la lista práctica, de lo más cercano a lo más lejano."
+        }
+      },
+      "manuelAntonio": {
+        "badge": "Recomendación extra",
+        "title": "Parque Nacional Manuel Antonio",
+        "body": "Si quiere ver fauna — sobre todo monos, perezosos y aves tropicales — este es el lugar. Bosque lluvioso, vida silvestre y playas hermosas en una sola visita.",
+        "tip": "Las entradas al parque deben comprarse con anticipación, así que planifique. Con gusto las gestionamos y compramos por usted — solo pídanoslo."
+      },
+      "closing": {
+        "title": "Un último recordatorio",
+        "body": "Esté pendiente de sus pertenencias en todo momento, evite dejar objetos de valor a la vista dentro del vehículo y siempre revise la marea y las condiciones del mar antes de ir a la playa. Disfrute nuestra hermosa costa."
+      },
+      "help": {
+        "title": "¿Necesita ayuda para planear el día?",
+        "body": "Cuéntenos qué le gustaría hacer y nosotros armamos el día — entradas, horarios, mareas y transporte incluidos.",
+        "cta": "Escríbanos por WhatsApp"
+      }
+    },
+    "places": {
+      "pinuelas": {
+        "blurb": "Forma parte del Parque Nacional Marino Ballena y, por ahora, no se cobra entrada en este acceso. Al entrar, camine hacia la izquierda para encontrar el mejor lugar.",
+        "tags": [
+          "P. N. Marino Ballena",
+          "Sin entrada",
+          "Portón cierra ~3:00 PM"
+        ],
+        "notes": [
+          "El portón de entrada normalmente cierra alrededor de las 3:00 PM, así que llegue con tiempo suficiente.",
+          "Lo que más nos gusta es el agua: las olas se forman cerca de la orilla, así que en vez de romper sobre usted lo levantan y lo bajan suavemente. Increíblemente relajante."
+        ]
+      },
+      "chaman": {
+        "blurb": "También dentro del Parque Nacional Marino Ballena. De todas las entradas del parque, esta es la que recomendamos si el plan es simplemente disfrutar la playa — caminar por la arena, descansar y quedarse al atardecer.",
+        "tags": [
+          "P. N. Marino Ballena",
+          "~$6 por persona",
+          "Solo tarjeta",
+          "Atardecer"
+        ],
+        "notes": [
+          "La entrada cuesta aproximadamente $6 por persona y el pago es solo con tarjeta.",
+          "El parqueo es sobre la calle. Evite dejar objetos de valor a la vista dentro del vehículo.",
+          "Nunca deje sus pertenencias solas en la playa, aunque parezca tranquila y vacía."
+        ]
+      },
+      "ventanas": {
+        "blurb": "\"Playa Ventanas\" — el nombre viene de las formaciones rocosas de la costa, que se abren como ventanas hacia el mar. Una de nuestras favoritas, sobre todo en marea baja.",
+        "tags": [
+          "Mejor en marea baja",
+          "Cuevas y arcos",
+          "Llena los fines de semana"
+        ],
+        "notes": [
+          "En marea baja se puede caminar por las aberturas naturales y explorar las cuevas. Ver el mar entrar y salir entre la roca es justamente lo que vale el viaje.",
+          "El acceso a las aberturas depende por completo de las condiciones del mar — revise la marea con cuidado antes de ir.",
+          "Los fines de semana puede llenarse."
+        ]
+      },
+      "arco": {
+        "blurb": "Una recomendación especial. A Playa Arco se llega por La Cusinga Lodge, siguiendo un sendero autoguiado que baja por el bosque tropical hasta que los árboles se abren sobre la arena — la caminata es la mitad de la experiencia.",
+        "tags": [
+          "Acceso por sendero",
+          "Por La Cusinga Lodge",
+          "Restaurante con vista al mar"
+        ],
+        "notes": [
+          "Recomendamos muchísimo quedarse en el restaurante del lodge: una vista increíble al océano, un entorno precioso y comida realmente deliciosa.",
+          "Confirme el acceso con el lodge antes de salir."
+        ]
+      },
+      "linda": {
+        "blurb": "A una hora y media de San Buenas, y vale la pena si busca una experiencia de playa más remota. Muy ancha, muy amplia, tranquila y natural.",
+        "tags": [
+          "~1.5 h",
+          "Remota",
+          "Sin servicios"
+        ],
+        "notes": [
+          "No hay restaurantes, baños ni otros servicios cerca — lleve agua, snacks y todo lo que necesite para el día.",
+          "Hay una pequeña pulpería justo donde se hace el giro para entrar."
+        ]
+      },
+      "ballena": {
+        "blurb": "Más tranquila y menos turística que sus vecinas. Un lugar hermoso para disfrutar el entorno, caminar por la orilla y pasar un rato lejos de las playas más llenas.",
+        "tags": [
+          "Tranquila",
+          "Buena para caminar"
+        ],
+        "notes": []
+      },
+      "tortuga": {
+        "blurb": "Otro tramo de costa remoto y natural. Venga preparado con su propia comida y bebida.",
+        "tags": [
+          "Remota",
+          "Sin servicios"
+        ],
+        "notes": [
+          "Buena parte de esta costa está protegida, por eso no encontrará restaurantes ni desarrollo en cada playa. La zona de Playa Chamán es una de las pocas con más servicios."
+        ]
+      },
+      "hermosa": {
+        "blurb": "Uno de los mejores lugares de esta costa para ver un atardecer del Pacífico. Es conocida sobre todo como playa de surf, y es por eso que la recomendamos — el atardecer y el paisaje.",
+        "tags": [
+          "Atardecer",
+          "Surf",
+          "Corrientes fuertes"
+        ],
+        "notes": [
+          "Si piensa entrar al agua, tenga especial cuidado: esta playa es conocida por sus corrientes de resaca y condiciones exigentes.",
+          "Hay salvavidas en la playa. Si decide nadar, consúlteles primero y siga sus recomendaciones. Nunca subestime el mar aquí."
+        ]
+      },
+      "dominical": {
+        "blurb": "Muy conocida por su cultura de surf y un buen lugar para conocer un pueblo playero con vida. El pueblo vale toda la visita — restaurantes, tiendas pequeñas y un ambiente local encantador.",
+        "tags": [
+          "Pueblo surfero",
+          "Restaurantes y tiendas",
+          "Poca sombra"
+        ],
+        "notes": [
+          "La playa en sí es principalmente para surf, así que no es la mejor opción para nadar o pasar el día en la arena — y hay pocas zonas con sombra.",
+          "Mama Tucan: una tienda preciosa con una gran selección de productos. Vale la pena la parada.",
+          "Fuego Brew Co.: una excelente cervecería y un lindo lugar para comer y tomar algo."
+        ]
+      },
+      "dominicalito": {
+        "blurb": "Una linda playa adicional en la zona de Dominical — vale la pena si quiere conocer otro tramo de costa mientras esté por ahí.",
+        "tags": [
+          "Cerca de Dominical"
+        ],
+        "notes": []
+      },
+      "nauyaca": {
+        "blurb": "Una de las cascadas más espectaculares de Costa Rica, con varios niveles, perfecta para nadar y hacer senderismo.",
+        "tags": [
+          "Para nadar",
+          "Senderismo"
+        ],
+        "notes": []
+      },
+      "santa-lucia": {
+        "blurb": "Una joya escondida con piscinas de agua cristalina, ideal para una escapada refrescante en medio de la selva.",
+        "tags": [
+          "Pozas cristalinas"
+        ],
+        "notes": []
+      },
+      "uvita-falls": {
+        "blurb": "Famosa por su tobogán natural de roca y su tranquilo entorno selvático.",
+        "tags": [
+          "Tobogán natural"
+        ],
+        "notes": []
+      },
+      "pavon": {
+        "blurb": "Pequeña pero única, con una gran roca en el centro que la hace muy especial.",
+        "tags": [],
+        "notes": []
+      },
+      "chontales": {
+        "blurb": "Un paraíso remoto con impresionantes cascadas y piscinas de arcilla azul terapéutica.",
+        "tags": [
+          "Remoto",
+          "Arcilla azul"
+        ],
+        "notes": []
+      },
+      "marino-ballena": {
+        "blurb": "Un santuario marino con playas vírgenes, avistamiento de ballenas y aventuras de snorkel.",
+        "tags": [
+          "Ballenas",
+          "Snorkel"
+        ],
+        "notes": []
+      },
+      "manuel-antonio": {
+        "blurb": "Un parque nacional reconocido mundialmente, lleno de fauna exótica, senderos exuberantes y playas impresionantes.",
+        "tags": [
+          "Entradas por anticipado",
+          "Vida silvestre"
+        ],
+        "notes": []
+      },
+      "corcovado": {
+        "blurb": "La joya de la corona del sistema de parques nacionales de Costa Rica.",
+        "tags": [],
+        "notes": []
+      },
+      "citrus": {
+        "blurb": "Cocina internacional y de fusión en Plaza Tangara; una opción muy popular para una cena especial.",
+        "tags": [],
+        "notes": []
+      },
+      "mosaic": {
+        "blurb": "Platos de inspiración asiática, sushi, tapas y una cena con enfoque en vinos.",
+        "tags": [],
+        "notes": []
+      },
+      "zaika": {
+        "blurb": "Cocina india, bar y parrilla — el lugar de la zona para un curry.",
+        "tags": [],
+        "notes": []
+      },
+      "sebas": {
+        "blurb": "Parrilla argentina y pizza artesanal al horno de leña, con mariscos también en el menú.",
+        "tags": [],
+        "notes": []
+      },
+      "tribu": {
+        "blurb": "Cocina creativa y fresca, y batidos muy buenos.",
+        "tags": [],
+        "notes": []
+      },
+      "exotica": {
+        "blurb": "Alta cocina con técnica francesa e influencias internacionales. Se recomienda reservar.",
+        "tags": [
+          "Reserve con tiempo"
+        ],
+        "notes": []
+      },
+      "pizza-time": {
+        "blurb": "Pizza, para comer ahí o llevar a la casa.",
+        "tags": [
+          "Para llevar"
+        ],
+        "notes": []
+      },
+      "la-fogata": {
+        "blurb": "Pizza al horno de leña con mozzarella fresca, además de platos italianos, pollo asado y mariscos.",
+        "tags": [],
+        "notes": []
+      },
+      "la-choza-alejo": {
+        "blurb": "Comida mexicana y tex-mex fresca — burritos, fajitas, quesadillas, enchiladas, ceviche y margaritas, con opciones veganas y vegetarianas.",
+        "tags": [
+          "Opciones veganas y veggie"
+        ],
+        "notes": []
+      },
+      "beehive": {
+        "blurb": "Cocina mediterránea, y la cena más arreglada de Uvita.",
+        "tags": [],
+        "notes": []
+      },
+      "indomitos": {
+        "blurb": "Café de día, bar por la noche.",
+        "tags": [],
+        "notes": []
+      },
+      "bamboo-room": {
+        "blurb": "Restaurante y bar en la selva en Alma de Ojochal, conocido por su entorno, sus cocteles y su ambiente con música en vivo.",
+        "tags": [],
+        "notes": []
+      },
+      "heliconia": {
+        "blurb": "Comida tropical relajada con mariscos y platos internacionales con influencia costarricense.",
+        "tags": [],
+        "notes": []
+      },
+      "fusion": {
+        "blurb": "Fusión de inspiración asiática, incluido sushi, junto a un amplio menú internacional.",
+        "tags": [],
+        "notes": []
+      },
+      "potz-bistro": {
+        "blurb": "Un bistró casual y cafetería para desayunos, café, sándwiches y comidas.",
+        "tags": [],
+        "notes": []
+      },
+      "el-castillo": {
+        "blurb": "Comida en la cima con vistas panorámicas del Pacífico; especialmente linda al atardecer.",
+        "tags": [
+          "Vista al atardecer"
+        ],
+        "notes": []
+      },
+      "gatos-locos": {
+        "blurb": "Bar y parrilla casual y relajado, con comida de inspiración mexicana y toques costarricenses.",
+        "tags": [],
+        "notes": []
+      },
+      "soda-ojoche": {
+        "blurb": "Una soda local con comida costarricense tradicional y casados.",
+        "tags": [],
+        "notes": []
+      },
+      "pancito-cafe": {
+        "blurb": "Panadería y café de estilo francés, con repostería, panes, café y desayunos.",
+        "tags": [],
+        "notes": []
+      },
+      "tagua-cafe": {
+        "blurb": "Café de jardín al aire libre, con café de especialidad y un ambiente relajado de desayuno.",
+        "tags": [],
+        "notes": []
+      },
+      "botanica": {
+        "blurb": "Una botica herbal y tienda de bienestar: hierbas, tés, cuidado natural de la piel, aceites esenciales y productos botánicos. Villas de Ojochal, Local #2, al lado de Citrus.",
+        "tags": [
+          "Bienestar"
+        ],
+        "notes": []
+      },
+      "bakery-cr": {
+        "blurb": "Panadería y desayunos en Uvita — panes, repostería y un buen café de la mañana.",
+        "tags": [],
+        "notes": []
+      },
+      "panoramika": {
+        "blurb": "Cafetería de estilo alemán sobre Uvita, con desayunos, almuerzos, repostería y una vista panorámica que es buena parte del motivo para ir. Lo que hay que pedir es la bandeja de desayuno para compartir.",
+        "tags": [
+          "Vista panorámica"
+        ],
+        "notes": []
+      },
+      "the-dome": {
+        "blurb": "Cocina americana y centroamericana en un ambiente relajado, con buen pescado y precios justos. Una parada confiable para desayunar.",
+        "tags": [],
+        "notes": []
+      },
+      "cafe-vivo": {
+        "blurb": "Una cafetería pequeña y acogedora con excelente café, pasteles y salados — y una zona de jardín junto a una quebrada. Famosa por el pan de banano sin gluten y los rollos de canela.",
+        "tags": [
+          "Mesas en el jardín"
+        ],
+        "notes": []
+      },
+      "sibu": {
+        "blurb": "Restaurante y tienda de café — para desayunar con calma y llevarse café en grano a la casa.",
+        "tags": [],
+        "notes": []
+      },
+      "super-bm": {
+        "blurb": "Supermercado",
+        "tags": [],
+        "notes": []
+      },
+      "maxi-pali": {
+        "blurb": "Supermercado",
+        "tags": [],
+        "notes": []
+      },
+      "farmacia-ibarra": {
+        "blurb": "Farmacia",
+        "tags": [],
+        "notes": []
+      },
+      "banco-bcr": {
+        "blurb": "Banco y cajero",
+        "tags": [],
+        "notes": []
+      },
+      "gasolinera-colonia": {
+        "blurb": "Gasolinera",
+        "tags": [],
+        "notes": []
+      },
+      "pescaderia-brisa": {
+        "blurb": "Pescadería",
+        "tags": [],
+        "notes": []
+      },
+      "tecno-mundo": {
+        "blurb": "Reparación de computadoras y celulares",
+        "tags": [],
+        "notes": []
+      },
+      "cls-autoshop": {
+        "blurb": "Taller automotriz",
+        "tags": [],
+        "notes": []
+      },
+      "artifice": {
+        "blurb": "Tienda de souvenirs",
+        "tags": [],
+        "notes": []
+      }
+    }
   }
 }

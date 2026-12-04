@@ -1905,8 +1905,8 @@
     "links": {
       "houses": "Houses",
       "tours": "Tours & Activities",
-      "goodToKnow": "Good to Know",
-      "emergencias": "Emergency Contacts"
+      "emergencias": "Emergency Contacts",
+      "guide": "Guide"
     }
   },
   "properties": {
@@ -1945,8 +1945,8 @@
           "href": "/#tours"
         },
         {
-          "label": "Good to Know",
-          "href": "/#bueno-saber"
+          "label": "Guest Guide",
+          "href": "/guide/"
         },
         {
           "label": "Emergency Contacts",
@@ -2268,7 +2268,10 @@
       "step4": "Review & submit",
       "step4Body": "Scroll to the order summary at the bottom, add any allergies or notes, and submit — we'll confirm before your stay.",
       "enhancements": "Enhancements",
-      "enhancementsLocked": "Select a massage, facial, or package above to unlock enhancements."
+      "enhancementsLocked": "Select a massage, facial, or package above to unlock enhancements.",
+      "preferredTime": "Preferred time",
+      "morning": "Morning",
+      "afternoon": "Afternoon"
     }
   },
   "fishingTours": {
@@ -2752,5 +2755,887 @@
     "name": "Name",
     "whatsappOptional": "WhatsApp (optional)",
     "required": "Required"
+  },
+  "guide": {
+    "pill": "Before & during your stay",
+    "title": "Guest Guide",
+    "subtitle": "Two things worth reading: what to bring, and where to go once you are here. Everything below is written by the people who live on this coast.",
+    "backToTop": "Back to top",
+    "jumpTo": "Jump to",
+    "topics": {
+      "checklist": {
+        "label": "Before you travel",
+        "short": "Packing",
+        "kicker": "Topic 01",
+        "title": "Packing & preparation",
+        "description": "A tried-and-true checklist for a Costa Rica adventure — what to pack, what to leave at home, and the handful of things guests always wish they had brought."
+      },
+      "explore": {
+        "label": "Explore the area",
+        "short": "Explore",
+        "kicker": "Topic 02",
+        "title": "Beaches, nature & local favourites",
+        "description": "Beaches, waterfalls, national parks and the restaurants, cafés and everyday places we actually use — with directions one tap away."
+      }
+    },
+    "checklist": {
+      "kicker": "Topic 01 — Before you travel",
+      "heading": "Packing for your trip",
+      "description": "The right clothing makes a real difference here. Costa Rica's weather changes by region and by elevation, so layering and quick-dry fabrics beat volume every time.",
+      "nav": {
+        "weather": "Weather & seasons",
+        "tips": "Do's & don'ts",
+        "lists": "What to pack",
+        "family": "With little ones",
+        "rain": "Packing for rain"
+      },
+      "weather": {
+        "kicker": "Start here",
+        "heading": "Weather & seasons",
+        "description": "What you pack depends far more on when you come than on where you go. Costa Rica doesn't really have four seasons — it has a dry half and a green half, and the temperature barely moves between them.",
+        "seasonsLabel": "The two halves of the year",
+        "seasons": {
+          "dry": {
+            "label": "Dry season",
+            "range": "Mid-December – April",
+            "body": "Blue skies, very little rain and the brightest light of the year. It is also the hottest and the busiest, with dust on the dirt roads and the forest at its driest."
+          },
+          "transition": {
+            "label": "In between",
+            "range": "April & November",
+            "body": "The turning points, and quietly two of the best months to come. Mostly dry days with the occasional afternoon shower, and the landscape green without the crowds."
+          },
+          "green": {
+            "label": "Green season",
+            "range": "May – mid-November",
+            "body": "Rain most days, but almost never all day. Everything is lush, the rivers and waterfalls run full, the beaches are quiet and the rates are kinder."
+          }
+        },
+        "rhythm": {
+          "heading": "How a day actually goes",
+          "body": "On this coast you can expect 24–32 °C all year round, in either season. What changes is the sky, and it changes on a fairly predictable schedule.",
+          "points": [
+            "Mornings are the dependable part of the day, in almost every month. The sky is usually at its clearest between sunrise and noon — which is why we suggest planning beaches, boat trips and long drives before lunch.",
+            "Clouds build through the middle of the day, and rain — when it comes — tends to arrive in the afternoon or early evening.",
+            "Rain here is heavy and short rather than light and endless. An hour or two, and then it clears.",
+            "Elevation changes everything. Twenty minutes inland and uphill can be noticeably cooler and much wetter than the beach you just left.",
+            "Humidity is high all year. Quick-dry fabrics are worth more to you than extra clothes."
+          ]
+        },
+        "selector": {
+          "label": "Travelling in a particular month?",
+          "hint": "Pick your month for a closer look at what to expect.",
+          "rainLabel": "Typical rainfall",
+          "packLabel": "Pack extra",
+          "highlightLabel": "Also happening",
+          "scale": [
+            "Very low",
+            "Low",
+            "Moderate",
+            "High",
+            "Very high"
+          ]
+        },
+        "months": {
+          "jan": {
+            "label": "January",
+            "short": "Jan",
+            "headline": "Peak dry season",
+            "body": "One of the driest, sunniest months of the year, with a steady breeze off the Pacific. Clear mornings, clear afternoons, and the best visibility of the year for boat trips and snorkelling.",
+            "pack": "Strong sun protection, a hat, and more water than you think you need.",
+            "highlight": "Humpback whales from the northern hemisphere are in Marino Ballena."
+          },
+          "feb": {
+            "label": "February",
+            "short": "Feb",
+            "headline": "The driest month",
+            "body": "The forest is dry, the dirt roads are dusty and the sky stays open almost every day. Hot in the middle of the day, lovely in the evenings.",
+            "pack": "Sunglasses, and a buff or light scarf for dusty roads.",
+            "highlight": "Humpback whale season continues."
+          },
+          "mar": {
+            "label": "March",
+            "short": "Mar",
+            "headline": "Dry and hot",
+            "body": "The hottest stretch of the year, with strong sun from mid-morning onwards. The beaches are at their most inviting early and late in the day.",
+            "pack": "Electrolytes, a sun hat and a long-sleeve UV shirt.",
+            "highlight": "The last weeks of the northern whale season."
+          },
+          "apr": {
+            "label": "April",
+            "short": "Apr",
+            "headline": "The turn of the season",
+            "body": "Mostly dry, with the first short afternoon showers appearing towards the end of the month. The forest starts to green up again and the heat eases slightly.",
+            "pack": "A packable rain jacket, just in case.",
+            "highlight": ""
+          },
+          "may": {
+            "label": "May",
+            "short": "May",
+            "headline": "Green season begins",
+            "body": "The rains return, usually as one heavy afternoon shower after a bright morning. Everything turns green within a couple of weeks and the first waterfalls come back to life.",
+            "pack": "Rain jacket, a dry bag and quick-dry clothing.",
+            "highlight": ""
+          },
+          "jun": {
+            "label": "June",
+            "short": "Jun",
+            "headline": "Green and settled",
+            "body": "A reliable rhythm sets in: sunny mornings, afternoon rain. Waterfalls run strong, the forest is loud with wildlife and the beaches are quiet.",
+            "pack": "Water shoes for rivers and waterfalls.",
+            "highlight": ""
+          },
+          "jul": {
+            "label": "July",
+            "short": "Jul",
+            "headline": "The \"little summer\"",
+            "body": "July often brings a drier spell in the middle of the green season — locals call it the veranillo. Expect more sun than the calendar suggests, with rain still likely late in the day.",
+            "pack": "Both sun protection and a rain jacket — you will use both.",
+            "highlight": "Humpback whales arrive from the southern hemisphere."
+          },
+          "aug": {
+            "label": "August",
+            "short": "Aug",
+            "headline": "Green, warm and quiet",
+            "body": "Rain picks up again through the month, still mostly in the afternoon and evening. One of the best months of the year for seeing wildlife.",
+            "pack": "Insect repellent and a second pair of shoes.",
+            "highlight": "Whale watching season."
+          },
+          "sep": {
+            "label": "September",
+            "short": "Sep",
+            "headline": "The wettest month",
+            "body": "The rainiest month on this coast, and the most dramatic. Mornings are often still clear; afternoons are serious. Rivers and waterfalls are at their fullest and the coast is almost empty.",
+            "pack": "A proper rain jacket, dry bags for electronics and a wet bag for clothes.",
+            "highlight": "Peak whale watching."
+          },
+          "oct": {
+            "label": "October",
+            "short": "Oct",
+            "headline": "Wet, lush and empty",
+            "body": "The other very wet month, and the quietest of the year. If the rain doesn't bother you, the coast is effectively yours.",
+            "pack": "Everything waterproof, plus one warmer layer for cool evenings.",
+            "highlight": "The last of the southern whale season."
+          },
+          "nov": {
+            "label": "November",
+            "short": "Nov",
+            "headline": "Drying out",
+            "body": "Rain tapers off through the month, and the second half often feels like the dry season arriving early — while the landscape is still completely green from the months before.",
+            "pack": "A light rain jacket for the first half of the month.",
+            "highlight": ""
+          },
+          "dec": {
+            "label": "December",
+            "short": "Dec",
+            "headline": "Dry season returns",
+            "body": "The rain stops, the skies open, and the green from the wet months is still everywhere. A lot of people's favourite month on this coast.",
+            "pack": "Sun protection, and one warmer layer for breezy evenings.",
+            "highlight": "Northern humpback whales begin to arrive."
+          }
+        }
+      },
+      "tips": {
+        "kicker": "Five rules",
+        "heading": "Packing do's and don'ts",
+        "doLabel": "Do",
+        "dontLabel": "Don't",
+        "items": [
+          {
+            "tone": "do",
+            "title": "Pack for the weather and your itinerary",
+            "points": [
+              "Consider every scheduled activity when you pack — the right clothing makes a big difference.",
+              "Layering is key. The weather varies by region and by elevation.",
+              "Choose lightweight, quick-dry clothing whenever possible.",
+              "Bring comfortable shoes for walking and exploring.",
+              "Pack one nicer outfit for a special dinner or an evening out."
+            ]
+          },
+          {
+            "tone": "dont",
+            "title": "Don't pack everything in your suitcase",
+            "points": [
+              "If your luggage is delayed or lost, a small carry-on with medications, important documents, valuables and a change of clothes can be a lifesaver."
+            ]
+          },
+          {
+            "tone": "do",
+            "title": "Pack light",
+            "points": [
+              "You're allowed one medium-sized suitcase and a carry-on such as a backpack, handbag or small duffel bag.",
+              "Bring only what you truly need — you'll be carrying your own luggage.",
+              "And don't forget to leave room for souvenirs."
+            ]
+          },
+          {
+            "tone": "dont",
+            "title": "Don't bring full-sized toiletries",
+            "points": [
+              "You don't need to bring the basics at all: every Arbórea stay includes shampoo, conditioner, body wash and body cream from a local organic brand.",
+              "For everything else, choose travel-sized bottles to save space and reduce weight.",
+              "You can refill your toiletries during the trip if you need to."
+            ]
+          },
+          {
+            "tone": "do",
+            "title": "Make your luggage easy to identify",
+            "points": [
+              "Tie a brightly coloured ribbon or luggage tag to the handle so you can spot it quickly at baggage claim."
+            ]
+          }
+        ]
+      },
+      "greenSeason": {
+        "kicker": "Travelling during green season?",
+        "heading": "Packing for the rain",
+        "lead": "Rain is part of the adventure here, and it very rarely costs you a day. What it does cost you is dry clothes — so the whole trick is packing things that recover quickly, and keeping the few items that must stay dry properly sealed.",
+        "blocks": [
+          {
+            "label": "What the days actually look like",
+            "points": [
+              "Bright mornings are the norm, even in September. Do the big things before lunch.",
+              "Showers usually arrive mid-afternoon and last one to three hours, then clear.",
+              "The landscape is at its best: rivers full, waterfalls at full power, everything green.",
+              "Far fewer people on the beaches and in the parks."
+            ]
+          },
+          {
+            "label": "What to bring",
+            "points": [
+              "A lightweight rain jacket or poncho. An umbrella rarely survives the wind here.",
+              "Two pairs of shoes, so one can dry while you wear the other.",
+              "Quick-dry fabrics over cotton — cotton stays damp all day in this humidity.",
+              "A dry bag or waterproof pouch for phone, documents and camera.",
+              "Zip bags or a wet bag for soaked clothing on the way home.",
+              "A small microfibre towel that lives in the daypack."
+            ]
+          },
+          {
+            "label": "On the road",
+            "points": [
+              "Afternoon downpours cut visibility sharply. Leave earlier rather than later.",
+              "Dirt roads and river crossings change fast after heavy rain. Never cross moving water when you cannot see the bottom.",
+              "Ask us about conditions before a long drive — we check them daily."
+            ]
+          }
+        ],
+        "footerLabel": "Our best advice",
+        "footer": "Pack light, stay flexible and embrace the rain."
+      },
+      "proTip": {
+        "badge": "Pro tip",
+        "title": "Don't overpack shoes",
+        "body": "A comfortable everyday shoe, proper hiking footwear and a pair of water-friendly sandals will cover most adventures."
+      },
+      "lists": {
+        "kicker": "Check it off",
+        "heading": "What to pack",
+        "description": "Tap an item to tick it off. Your progress stays on this device for the rest of the session.",
+        "progressLabel": "packed",
+        "ofLabel": "of",
+        "reset": "Clear all",
+        "allDone": "All packed. Have a wonderful trip."
+      },
+      "groups": {
+        "adventure": {
+          "title": "Adventure items",
+          "subtitle": "Days out, trails, water and sun",
+          "items": [
+            "Small daypack",
+            "Reusable water bottle",
+            "Headlamp or small flashlight",
+            "Binoculars (if available)",
+            "Lightweight rain jacket",
+            "Comfortable sneakers",
+            "Hiking shoes / trail shoes",
+            "Closed-toe water sandals or water shoes",
+            "Socks",
+            "Quick-dry / breathable clothing",
+            "Long-sleeve UV shirt / rash guard",
+            "Fishing hat or cap",
+            "Insect repellent",
+            "Ocean-friendly sunscreen",
+            "Sunglasses",
+            "Dry bag / waterproof phone pouch",
+            "Bathing suit",
+            "Quick-dry towel"
+          ]
+        },
+        "electronics": {
+          "title": "Electronics",
+          "subtitle": "Power, photos and backups",
+          "items": [
+            "Phone + charger",
+            "Power bank",
+            "Waterproof phone pouch",
+            "Camera / GoPro (optional)",
+            "Extra memory card (if needed)"
+          ]
+        },
+        "personal": {
+          "title": "Personal items",
+          "subtitle": "Documents, medication and everyday comfort",
+          "items": [
+            "Passport + digital backup",
+            "Copy of passport",
+            "Copy of travel insurance information",
+            "Personal hygiene products",
+            "Prescription medications",
+            "Casual / lightweight clothing",
+            "Pajamas",
+            "Underwear",
+            "Earplugs",
+            "Lightweight sweater / fleece",
+            "Flip-flops",
+            "Chapstick / lip balm",
+            "Journal (optional)"
+          ]
+        },
+        "kids": {
+          "title": "Little adventurers",
+          "subtitle": "Toddlers and young children",
+          "items": [
+            "Child car seat / booster",
+            "Child carrier / hiking carrier",
+            "Closed-toe water shoes",
+            "UV shirt / rash guard",
+            "Sun hat",
+            "Extra swimwear",
+            "Extra changes of clothes",
+            "Lightweight rain jacket / poncho",
+            "Extra socks",
+            "Wet bag for wet clothing",
+            "Child-size water bottle",
+            "Favourite snacks",
+            "Comfort item / favourite toy",
+            "Wipes & tissues",
+            "Child-safe sunscreen",
+            "Insect repellent",
+            "Medications",
+            "Personal essentials"
+          ]
+        }
+      },
+      "waterShoes": {
+        "badge": "Optional, highly recommended",
+        "title": "Closed-toe water sandals or water shoes",
+        "body": "Worth their space for waterfalls, beaches, rivers, kayaking and any other wet activity. Look for comfortable, quick-drying footwear with good traction."
+      },
+      "daypack": {
+        "badge": "Daypack tip",
+        "title": "What to carry when you head out",
+        "body": "Keep your rain jacket, sunscreen, insect repellent, water bottle, phone, personal medications and a few essentials with you when you head out for the day."
+      },
+      "family": {
+        "kicker": "Travelling with little adventurers?",
+        "heading": "What makes family days here work",
+        "lead": "Costa Rica is wonderful with children — warm water, wildlife close enough to point at, and very different places within a short drive of each other. A handful of small decisions are what separate a long day from a lovely one.",
+        "blocks": [
+          {
+            "label": "Getting around",
+            "points": [
+              "A child restraint is required by law in Costa Rica for children up to 12 years old or under 1.45 m. Bring your own seat if you can — the right size is not always available locally.",
+              "The roads here wind. Keep water, snacks, wipes and a change of clothes within arm's reach, not in the boot.",
+              "Distances look short on a map and take longer in practice. Plan one main thing per day and let the rest happen.",
+              "A carrier beats a stroller almost everywhere here — trails, sand and village pavements are not stroller country."
+            ]
+          },
+          {
+            "label": "Sun, water and bugs",
+            "points": [
+              "The sun is strong even through cloud. A long-sleeve rash guard protects better than any reapplication schedule.",
+              "Closed-toe water shoes, every time: rocks and shells at the beaches, slick stone at the rivers, hot sand in the middle of the day.",
+              "Rip currents are real on this coast. Keep children within arm's reach, and where there are lifeguards, ask them where it is safe before going in.",
+              "A child-safe repellent, applied before dusk — that is when the mosquitoes arrive.",
+              "Don't feed the monkeys, however close they come, and keep food sealed on the terrace."
+            ]
+          },
+          {
+            "label": "Rain, wet clothes and downtime",
+            "points": [
+              "A little rain doesn't have to stop the fun — but double what you would normally bring of socks, swimwear and clothes. Things dry slowly here.",
+              "A wet bag keeps soaked clothing away from everything else in the daypack.",
+              "Keep one full change of clothes in the car at all times. It gets used.",
+              "Build a quiet hour into the afternoon. The heat tires children out far faster than the walking does."
+            ]
+          },
+          {
+            "label": "Comfort",
+            "points": [
+              "A favourite toy or blanket does a lot of quiet work in an unfamiliar house.",
+              "Familiar snacks for the first day or two, while everyone adjusts to the heat and the hours.",
+              "Earplugs for light sleepers — the jungle is beautiful and it is not quiet at 5 am."
+            ]
+          }
+        ],
+        "footerLabel": "Tell us before you arrive",
+        "footer": "Send us the ages of your children and we'll have the house ready — crib, high chair, pool safety and anything else you need."
+      }
+    },
+    "explore": {
+      "kicker": "Topic 02 — Explore the area",
+      "heading": "Crafted by locals",
+      "description": "There are so many beautiful beaches to explore along the Southern Pacific coast — from peaceful, remote sand to surf towns and extraordinary rock formations. Here is where we send our own friends.",
+      "mapCta": "Open in Google Maps",
+      "mapCtaShort": "Directions",
+      "callCta": "Call",
+      "whatsappCta": "WhatsApp",
+      "websiteCta": "Website",
+      "localPick": "Local pick",
+      "driveLabel": "from the house",
+      "driveShort": "min",
+      "driveAria": "Driving time from the house",
+      "tideCta": "Tide times",
+      "approxNote": "Drive times are estimates from the house by car, rounded to five minutes. Allow more in heavy afternoon rain.",
+      "goodToKnow": "Good to know",
+      "placeCount": "places",
+      "tides": {
+        "navLabel": "Tides",
+        "badge": "Read this first",
+        "heading": "Always check the tides",
+        "intro": "The single most important thing to keep in mind when visiting the beaches along Costa Rica's Pacific coast is to check the tide schedule before heading out.",
+        "cycle": "You will generally find two high tides and two low tides in a 24-hour period: roughly 6 hours and 12 minutes between a high and a low, and about 12 hours and 25 minutes between consecutive high tides.",
+        "statesLabel": "The four stages",
+        "states": [
+          {
+            "label": "Low tide",
+            "body": "The ocean retreats, exposing more beach — easier walking, tide pools, and the best time for certain beaches."
+          },
+          {
+            "label": "Rising tide",
+            "body": "The water gradually comes back in and the beach becomes considerably smaller."
+          },
+          {
+            "label": "High tide",
+            "body": "The ocean reaches its highest level, sometimes covering most of the beach."
+          },
+          {
+            "label": "Falling tide",
+            "body": "The water gradually retreats again."
+          }
+        ],
+        "recommendationLabel": "Our recommendation",
+        "recommendation": "Plan beach visits around low tide whenever you can. Arriving a couple of hours before the lowest point is ideal — the water is already retreating and there is usually more beach to enjoy.",
+        "warning": "Once the tide turns, the water can rise surprisingly fast and shrink the beach. Keep an eye on the time and avoid areas where rising water could block your way back.",
+        "cta": "Check the tide chart for Bahía Uvita"
+      },
+      "categories": {
+        "beaches": {
+          "label": "Beaches",
+          "heading": "Beaches to explore",
+          "description": "Each one offers something a little different. Check the tide before you choose."
+        },
+        "waterfalls": {
+          "label": "Waterfalls",
+          "heading": "Waterfalls",
+          "description": "Jungle pools, natural rock slides and a few hours away from the heat."
+        },
+        "parks": {
+          "label": "National parks",
+          "heading": "National parks",
+          "description": "Protected coastline and rainforest within reach of the house."
+        },
+        "food": {
+          "label": "Food & dining",
+          "heading": "Where to eat",
+          "description": "Ojochal village is five minutes from the house and has a food scene well out of proportion to its size; Uvita is half an hour north and has the rest. Everything below is grouped by where it is, with the nearest first.",
+          "subs": {
+            "ojochal": {
+              "label": "Ojochal village",
+              "description": "Famously good for a village this small — French, Asian, Costa Rican and everything in between, all within a few minutes of each other and of you."
+            },
+            "restaurants": {
+              "label": "Uvita & around",
+              "description": "Worth the drive north, and easy to combine with a beach day or the supermarket run."
+            },
+            "breakfast": {
+              "label": "Breakfast & coffee",
+              "description": "Where to start the day before heading to the beach."
+            }
+          }
+        },
+        "essentials": {
+          "label": "Essentials",
+          "heading": "Everyday essentials",
+          "description": "Groceries, pharmacy, bank, fuel, repairs and a fish market — the practical list, nearest first."
+        }
+      },
+      "manuelAntonio": {
+        "badge": "Bonus recommendation",
+        "title": "Manuel Antonio National Park",
+        "body": "If you would love to see wildlife — monkeys, sloths and tropical birds especially — this is the one. Rainforest, wildlife and beautiful beaches in a single visit.",
+        "tip": "Park tickets must be purchased in advance, so plan ahead. We're happy to arrange and purchase them for you — just ask."
+      },
+      "closing": {
+        "title": "A final reminder",
+        "body": "Keep an eye on your belongings at all times, avoid leaving valuables visible inside your vehicle, and always check the tides and ocean conditions before heading to the beach. Enjoy exploring our beautiful coastline."
+      },
+      "help": {
+        "title": "Need a hand planning a day?",
+        "body": "Tell us what you feel like doing and we'll put the day together — tickets, timing, tides and transport included.",
+        "cta": "Write to us on WhatsApp"
+      }
+    },
+    "places": {
+      "pinuelas": {
+        "blurb": "Part of Marino Ballena National Park, and at the moment no entrance fee is charged at this particular gate. Once you walk in, head left to find the loveliest spot.",
+        "tags": [
+          "Marino Ballena NP",
+          "No entrance fee",
+          "Gate closes ~3:00 PM"
+        ],
+        "notes": [
+          "The entrance gate normally closes around 3:00 PM, so arrive with enough time to enjoy the visit.",
+          "Our favourite part is the water itself: the waves tend to form close to shore, so instead of breaking over you they lift you up and set you back down. Wonderfully relaxing."
+        ]
+      },
+      "chaman": {
+        "blurb": "Also inside Marino Ballena National Park. Of all the park entrances this is the one we recommend if the plan is simply to enjoy the beach — walk the sand, relax, and stay for the sunset.",
+        "tags": [
+          "Marino Ballena NP",
+          "~$6 per person",
+          "Card payment only",
+          "Sunset"
+        ],
+        "notes": [
+          "The entrance fee is approximately $6 per person, and payment is by card only.",
+          "Parking is along the street. Avoid leaving valuables visible inside your vehicle.",
+          "Never leave your belongings unattended on the beach, even if it looks quiet and empty."
+        ]
+      },
+      "ventanas": {
+        "blurb": "\"Windows Beach\" — named for the rock formations along the shore that open like windows onto the ocean. One of our favourites, especially around low tide.",
+        "tags": [
+          "Best at low tide",
+          "Caves & rock arches",
+          "Busy on weekends"
+        ],
+        "notes": [
+          "At low tide you can walk through the natural openings and explore the caves. Watching the ocean flow in and out through the rock is the whole reason to come.",
+          "Access to the openings depends entirely on ocean conditions — check the tides carefully before visiting.",
+          "It can get crowded on weekends."
+        ]
+      },
+      "arco": {
+        "blurb": "A particularly special one. You reach Playa Arco through La Cusinga Lodge, following a self-guided trail down through tropical forest until the trees open onto the sand — the walk is half the experience.",
+        "tags": [
+          "Forest trail access",
+          "Via La Cusinga Lodge",
+          "Restaurant with ocean view"
+        ],
+        "notes": [
+          "We highly recommend stopping at the lodge's restaurant: an incredible ocean view, a beautiful setting and genuinely delicious food.",
+          "Check access arrangements with the lodge before heading out."
+        ]
+      },
+      "linda": {
+        "blurb": "About 1.5 hours from San Buenas, and worth considering if you are after a more remote beach experience. Very wide, very spacious, peaceful and natural.",
+        "tags": [
+          "~1.5 h away",
+          "Remote",
+          "No facilities"
+        ],
+        "notes": [
+          "There are no restaurants, bathrooms or other facilities nearby — bring water, snacks and anything else you need for the day.",
+          "There's a small grocery store right where you turn in."
+        ]
+      },
+      "ballena": {
+        "blurb": "Quieter and less touristy than its neighbours. A beautiful place to enjoy the surroundings, walk the shore and spend time away from the busier beaches.",
+        "tags": [
+          "Quiet",
+          "Good for walking"
+        ],
+        "notes": []
+      },
+      "tortuga": {
+        "blurb": "Another remote, natural stretch of coast. Come prepared with your own food and drinks.",
+        "tags": [
+          "Remote",
+          "No facilities"
+        ],
+        "notes": [
+          "Much of this coastline is protected, which is why you won't find restaurants and development along every beach. The area around Playa Chamán is one of the few with more services."
+        ]
+      },
+      "hermosa": {
+        "blurb": "One of the best places on this coast to watch a Pacific sunset. It is known primarily as a surfing beach, and that is what we recommend it for — the sunset and the scenery.",
+        "tags": [
+          "Sunset",
+          "Surf",
+          "Strong rip currents"
+        ],
+        "notes": [
+          "If you plan to get into the water, be especially careful: this beach is known for strong rip currents and challenging ocean conditions.",
+          "There are lifeguards on the beach. If you decide to swim, check with them first and follow their recommendations. Never underestimate the ocean here."
+        ]
+      },
+      "dominical": {
+        "blurb": "Well known for its surfing culture, and a great place to experience a lively little beach town. The town is absolutely worth exploring — restaurants, small shops and a lovely local atmosphere.",
+        "tags": [
+          "Surf town",
+          "Restaurants & shops",
+          "Little shade"
+        ],
+        "notes": [
+          "The beach itself is primarily for surfing, so it isn't the best choice for swimming or a long day on the sand — and there aren't many shaded areas.",
+          "Mama Tucan: a beautiful grocery store with a great selection of products. Worth stopping by.",
+          "Fuego Brew Co.: a great brewery and a nice spot for food and drinks."
+        ]
+      },
+      "dominicalito": {
+        "blurb": "A lovely additional beach in the Dominical area — worth considering if you want to discover another stretch of coastline while you are there.",
+        "tags": [
+          "Near Dominical"
+        ],
+        "notes": []
+      },
+      "nauyaca": {
+        "blurb": "One of the most spectacular waterfalls in Costa Rica, with several tiers — perfect for swimming and hiking.",
+        "tags": [
+          "Swimming",
+          "Hiking"
+        ],
+        "notes": []
+      },
+      "santa-lucia": {
+        "blurb": "A hidden gem with crystal-clear pools — an ideal, refreshing escape in the middle of the jungle.",
+        "tags": [
+          "Crystal-clear pools"
+        ],
+        "notes": []
+      },
+      "uvita-falls": {
+        "blurb": "Famous for its natural rock slide and its calm jungle setting.",
+        "tags": [
+          "Natural rock slide"
+        ],
+        "notes": []
+      },
+      "pavon": {
+        "blurb": "Small but unique, with a large rock right in the middle that makes it special.",
+        "tags": [],
+        "notes": []
+      },
+      "chontales": {
+        "blurb": "A remote paradise with impressive falls and therapeutic blue-clay pools.",
+        "tags": [
+          "Remote",
+          "Blue-clay pools"
+        ],
+        "notes": []
+      },
+      "marino-ballena": {
+        "blurb": "A marine sanctuary with unspoiled beaches, whale watching and snorkelling adventures.",
+        "tags": [
+          "Whale watching",
+          "Snorkelling"
+        ],
+        "notes": []
+      },
+      "manuel-antonio": {
+        "blurb": "A world-renowned national park, full of wildlife, lush trails and stunning beaches.",
+        "tags": [
+          "Tickets in advance",
+          "Wildlife"
+        ],
+        "notes": []
+      },
+      "corcovado": {
+        "blurb": "The crown jewel of Costa Rica's national park system.",
+        "tags": [],
+        "notes": []
+      },
+      "citrus": {
+        "blurb": "Elevated international and fusion cuisine in Plaza Tangara; a popular choice for a special dinner.",
+        "tags": [],
+        "notes": []
+      },
+      "mosaic": {
+        "blurb": "Asian-inspired dishes, sushi, tapas and a wine-focused dinner.",
+        "tags": [],
+        "notes": []
+      },
+      "zaika": {
+        "blurb": "Indian cuisine, bar and grill — the one place around here for a curry.",
+        "tags": [],
+        "notes": []
+      },
+      "sebas": {
+        "blurb": "Argentinian grill and wood-fired artisan pizza, with seafood on the menu too.",
+        "tags": [],
+        "notes": []
+      },
+      "tribu": {
+        "blurb": "Creative, fresh cooking and very good smoothies.",
+        "tags": [],
+        "notes": []
+      },
+      "exotica": {
+        "blurb": "Fine dining with French technique and international influences. Reservations are recommended.",
+        "tags": [
+          "Reservations recommended"
+        ],
+        "notes": []
+      },
+      "pizza-time": {
+        "blurb": "Pizza, to eat in or take back to the house.",
+        "tags": [
+          "Takeaway"
+        ],
+        "notes": []
+      },
+      "la-fogata": {
+        "blurb": "Wood-fired pizza with fresh mozzarella, plus Italian dishes, roast chicken and seafood.",
+        "tags": [],
+        "notes": []
+      },
+      "la-choza-alejo": {
+        "blurb": "Fresh Mexican and Tex-Mex — burritos, fajitas, quesadillas, enchiladas, ceviche and margaritas, with vegan and vegetarian options.",
+        "tags": [
+          "Vegan & veggie options"
+        ],
+        "notes": []
+      },
+      "beehive": {
+        "blurb": "Mediterranean cooking, and the most dressed-up dinner in Uvita.",
+        "tags": [],
+        "notes": []
+      },
+      "indomitos": {
+        "blurb": "Café by day, bar by evening.",
+        "tags": [],
+        "notes": []
+      },
+      "bamboo-room": {
+        "blurb": "Jungle restaurant and bar at Alma de Ojochal, known for its scenic setting, cocktails and live-music atmosphere.",
+        "tags": [],
+        "notes": []
+      },
+      "heliconia": {
+        "blurb": "Relaxed tropical dining with seafood and Costa Rican-influenced international dishes.",
+        "tags": [],
+        "notes": []
+      },
+      "fusion": {
+        "blurb": "Asian-inspired fusion, including sushi, alongside a broad international menu.",
+        "tags": [],
+        "notes": []
+      },
+      "potz-bistro": {
+        "blurb": "A casual bistro and coffee house for breakfast, coffee, sandwiches and meals.",
+        "tags": [],
+        "notes": []
+      },
+      "el-castillo": {
+        "blurb": "Hilltop dining with panoramic Pacific views; especially lovely around sunset.",
+        "tags": [
+          "Sunset views"
+        ],
+        "notes": []
+      },
+      "gatos-locos": {
+        "blurb": "Casual, laid-back bar and grill with Mexican-inspired food and Costa Rican touches.",
+        "tags": [],
+        "notes": []
+      },
+      "soda-ojoche": {
+        "blurb": "A local-style soda serving traditional Costa Rican meals and casados.",
+        "tags": [],
+        "notes": []
+      },
+      "pancito-cafe": {
+        "blurb": "French-style bakery and café for pastries, breads, coffee and breakfast.",
+        "tags": [],
+        "notes": []
+      },
+      "tagua-cafe": {
+        "blurb": "Open-air garden café with specialty coffee and a relaxed breakfast feel.",
+        "tags": [],
+        "notes": []
+      },
+      "botanica": {
+        "blurb": "A herbal apothecary and wellness shop: herbs, teas, natural skincare, essential oils and botanical products. Villas de Ojochal, Local #2, next to Citrus.",
+        "tags": [
+          "Wellness"
+        ],
+        "notes": []
+      },
+      "bakery-cr": {
+        "blurb": "Bakery and breakfast counter in Uvita — breads, pastries and a proper morning coffee.",
+        "tags": [],
+        "notes": []
+      },
+      "panoramika": {
+        "blurb": "German-style coffee house above Uvita, with breakfast, lunch, pastries and a panoramic view that is most of the reason to go. The sharing breakfast platter is the thing to order.",
+        "tags": [
+          "Panoramic view"
+        ],
+        "notes": []
+      },
+      "the-dome": {
+        "blurb": "American and Central American cooking in a relaxed setting, with good fish and fair prices. A dependable breakfast stop.",
+        "tags": [],
+        "notes": []
+      },
+      "cafe-vivo": {
+        "blurb": "A small, cosy coffee shop with excellent coffee, cakes and savouries — and a garden seating area by a stream. Known for the gluten-free banana bread and the cinnamon rolls.",
+        "tags": [
+          "Garden seating"
+        ],
+        "notes": []
+      },
+      "sibu": {
+        "blurb": "Restaurant and coffee store — a sit-down breakfast, and beans to take back to the house.",
+        "tags": [],
+        "notes": []
+      },
+      "super-bm": {
+        "blurb": "Supermarket",
+        "tags": [],
+        "notes": []
+      },
+      "maxi-pali": {
+        "blurb": "Supermarket",
+        "tags": [],
+        "notes": []
+      },
+      "farmacia-ibarra": {
+        "blurb": "Pharmacy",
+        "tags": [],
+        "notes": []
+      },
+      "banco-bcr": {
+        "blurb": "Bank & ATM",
+        "tags": [],
+        "notes": []
+      },
+      "gasolinera-colonia": {
+        "blurb": "Gas station",
+        "tags": [],
+        "notes": []
+      },
+      "pescaderia-brisa": {
+        "blurb": "Fish market",
+        "tags": [],
+        "notes": []
+      },
+      "tecno-mundo": {
+        "blurb": "Computer & phone repair",
+        "tags": [],
+        "notes": []
+      },
+      "cls-autoshop": {
+        "blurb": "Car repair shop",
+        "tags": [],
+        "notes": []
+      },
+      "artifice": {
+        "blurb": "Souvenir shop",
+        "tags": [],
+        "notes": []
+      }
+    }
   }
 }
