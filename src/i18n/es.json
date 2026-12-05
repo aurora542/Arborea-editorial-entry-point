@@ -2208,25 +2208,29 @@
       "massages": [
         {
           "label": "60 min",
-          "price": "$95"
+          "price": "{{p:wellnessSpa.massages.durationPricing.0.priceValue}}"
         },
         {
           "label": "90 min",
-          "price": "$120"
+          "price": "{{p:wellnessSpa.massages.durationPricing.1.priceValue}}"
         }
       ],
       "fourHandsHeading": "Masaje a Cuatro Manos",
       "fourHands": [
         {
           "label": "60 min",
-          "price": "$190"
+          "price": "{{p:wellnessSpa.massages.fourHands.durationPricing.0.priceValue}}"
+        },
+        {
+          "label": "90 min",
+          "price": "{{p:wellnessSpa.massages.fourHands.durationPricing.1.priceValue}}"
         }
       ],
       "facialsHeading": "Tratamientos Faciales",
       "facials": [
         {
           "label": "Limpieza Facial Profunda",
-          "price": "$80"
+          "price": "{{p:wellnessSpa.facials.items.0.priceValue}}"
         }
       ],
       "addonsHeading": "Complementos",
@@ -2234,7 +2238,7 @@
       "addons": [
         {
           "label": "Mini Facial, Exfoliación de Espalda, Masaje de Espalda, Masaje de Pies, Reflexología o Masaje Indio de Cabeza",
-          "price": "$40"
+          "price": "{{p:wellnessSpa.facials.addons.priceValue}}"
         }
       ],
       "note": "Precios por persona. Los paquetes para parejas se indican. Traslado e instalación incluidos para todos los huéspedes de las casas Arborea."

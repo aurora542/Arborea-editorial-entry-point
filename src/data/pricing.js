@@ -56,12 +56,12 @@ export const PRICES = {
   "wellnessSpa.facials.items.1.priceValue": 80,
   "wellnessSpa.massages.durationPricing.0.priceValue": 95,
   "wellnessSpa.massages.durationPricing.1.priceValue": 120,
-  "wellnessSpa.massages.fourHands.durationPricing.0.priceValue": 180,
+  "wellnessSpa.massages.fourHands.durationPricing.0.priceValue": 190,
   "wellnessSpa.massages.fourHands.durationPricing.1.priceValue": 220,
   "wellnessSpa.packages.items.0.priceValue": 240,
-  "wellnessSpa.packages.items.1.priceValue": 235,
-  "wellnessSpa.packages.items.2.priceValue": 230,
-  "wellnessSpa.packages.items.3.priceValue": 230,
+  "wellnessSpa.packages.items.1.priceValue": 250,
+  "wellnessSpa.packages.items.2.priceValue": 250,
+  "wellnessSpa.packages.items.3.priceValue": 250,
   "wellnessSpa.packages.items.4.priceValue": 140,
   "wellnessSpa.packages.items.5.priceValue": 140,
   "wellnessSpa.packages.items.6.priceValue": 140,
@@ -203,10 +203,17 @@ const TOKEN = /\{\{p:([^}]+)\}\}/g;
  * a missed one left the pricing table disagreeing with the cart.
  *
  * Such strings now carry `{{p:<path>}}` tokens, resolved here against the tree
- * that prices were just injected into. 49 strings were converted. The remainder
- * were deliberately left as literals: `tours.activities[].pricing[]` is an internal
- * operator rate card with numbers that exist nowhere else (and is not rendered),
- * and `wellnessSpa.pricing.*` display rows have no numeric counterpart.
+ * that prices were just injected into. The only strings deliberately left as
+ * literals are `tours.activities[].pricing[]` — an internal operator rate card
+ * with numbers that exist nowhere else, and that is not rendered.
+ *
+ * `wellnessSpa.pricing.*` USED TO be literals too, on the grounds that the rate
+ * table had no numeric counterpart. It drifted, exactly as you would expect: the
+ * published table read "$190" for a 60-minute four-hands massage while the cart
+ * charged $180, and the table listed only one of the two durations on sale. Both
+ * rows are tokenised now and the 90-minute row exists, so the table is derived
+ * from this file rather than retyped alongside it. Don't reintroduce a literal
+ * price string anywhere a guest can read it.
  */
 function resolveTokens(tree) {
   const walk = (node) => {

@@ -47,10 +47,16 @@ export const ORIGIN = { lat: 9.049502, lng: -83.5706 };
  *     is a map *search*, not a pin), so the figure is taken from a neighbour in
  *     the same village. Every Ojochal entry is in this bucket, keyed off Citrus
  *     and Exótica, which did resolve.
- *   - Unpaved access roads route optimistically. `linda` is the known case: the
- *     router says 64 min, the team's own note says "approximately 1.5 hours", and
- *     the team is right — 90 is used. Expect the same bias on any other remote
- *     entry, and trust a local figure over this file when you have one.
+ *   - Routers get rural Costa Rican roads wrong in BOTH directions, so two
+ *     entries carry the team's figure instead of the computed one:
+ *       `linda` — router 64 min, team "approximately 1.5 hours" → 90. Unpaved
+ *                 access roads route optimistically.
+ *       `pavon` — router 50 min, team ~25 → 25. The opposite error: OSM tags
+ *                 part of that road as a track, so the router crawls it.
+ *     A quick way to spot the next one: divide km by hours. Everything in this
+ *     file lands between 28 and 56 km/h, and anything outside that band is the
+ *     router guessing rather than describing a real road. Always trust a local
+ *     figure over this file.
  *
  * `km` is road distance, not straight line.
  */
@@ -215,15 +221,18 @@ export const GUIDE_PLACES = [
 
   /* ── Waterfalls ──────────────────────────────────────── nearest first ── */
   {
+    id: "pavon", category: "waterfalls", name: "Catarata El Pavón",
+    /* The team drives this in ~25 min. The router said 50, which works out at
+     * 14 km/h — half the speed of every other entry in this file, and the
+     * tell-tale sign of OSM `track` tagging on part of the road. The local
+     * figure wins; see the methodology note at the top. */
+    minutes: 25, km: 12,
+    map: "https://maps.app.goo.gl/zuvdpLXpDuN1ToWS9",
+  },
+  {
     id: "uvita-falls", category: "waterfalls", name: "Catarata Uvita",
     minutes: 35, km: 28,
     map: "https://maps.app.goo.gl/v3DEQabnuw2NQWM87",
-  },
-  {
-    id: "pavon", category: "waterfalls", name: "Catarata El Pavón",
-    /* Only 12 km, but the last stretch is a slow mountain road. */
-    minutes: 50, km: 12,
-    map: "https://maps.app.goo.gl/zuvdpLXpDuN1ToWS9",
   },
   {
     id: "santa-lucia", category: "waterfalls", name: "Cataratas Santa Lucía",

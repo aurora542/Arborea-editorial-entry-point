@@ -2208,25 +2208,29 @@
       "massages": [
         {
           "label": "60 min",
-          "price": "$95"
+          "price": "{{p:wellnessSpa.massages.durationPricing.0.priceValue}}"
         },
         {
           "label": "90 min",
-          "price": "$120"
+          "price": "{{p:wellnessSpa.massages.durationPricing.1.priceValue}}"
         }
       ],
       "fourHandsHeading": "Four Hands Massage",
       "fourHands": [
         {
           "label": "60 min",
-          "price": "$190"
+          "price": "{{p:wellnessSpa.massages.fourHands.durationPricing.0.priceValue}}"
+        },
+        {
+          "label": "90 min",
+          "price": "{{p:wellnessSpa.massages.fourHands.durationPricing.1.priceValue}}"
         }
       ],
       "facialsHeading": "Facial Treatments",
       "facials": [
         {
           "label": "Deep Facial Cleansing",
-          "price": "$80"
+          "price": "{{p:wellnessSpa.facials.items.0.priceValue}}"
         }
       ],
       "addonsHeading": "Add-ons",
@@ -2234,7 +2238,7 @@
       "addons": [
         {
           "label": "Mini Facial, Back Exfoliation, Back Massage, Foot Massage, Reflexology, or Indian Head Massage",
-          "price": "$40"
+          "price": "{{p:wellnessSpa.facials.addons.priceValue}}"
         }
       ],
       "note": "Prices are per person. Couples packages as indicated. Travel and setup included for all Arborea casa guests."
